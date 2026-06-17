@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn — Yard Fluent (coming soon)</title>
+  <meta name="description" content="Yard Fluent is building a self-paced course to help homeowners become fluent in their own yards. It's coming soon — sign up to hear when it's ready.">
+  <link rel="icon" href="/assets/favicon.ico" sizes="any">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Learn — Yard Fluent (coming soon)">
+  <meta property="og:description" content="A self-paced way to become fluent in your own yard, on the way. Sign up to be the first to know.">
+  <meta property="og:image" content="/assets/og-image.png">
+  <meta property="og:url" content="https://yardfluent.com/learn/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..600;1,400..500&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+  <!-- ===== SITE HEADER (keep in sync across pages) ===== -->
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="site-header__brand" href="/" aria-label="Yard Fluent — home">
+        <img src="/assets/yardfluent-logo-horizontal.svg" alt="Yard Fluent" width="230" height="84" class="site-header__logo">
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="/how-it-works">How it works</a></li>
+          <li><a href="/services">Services &amp; pricing</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/blog/">Field notes</a></li>
+          <li><a href="/learn/" aria-current="page">Learn</a></li>
+          <li class="primary-nav__cta"><a class="btn btn--primary" href="/book">Book a consult</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="section">
+      <img class="sprig-mark sprig-mark--tr" src="/assets/yardfluent-mark.png" alt="" aria-hidden="true">
+      <img class="sprig-mark sprig-mark--bl" src="/assets/yardfluent-mark.png" alt="" aria-hidden="true">
+      <div class="wrap coming-soon">
+        <p class="eyebrow">Learn · Coming soon</p>
+        <h1>Become fluent in your yard — at your own pace.</h1>
+        <p class="lead">We're building a self-paced course that brings the Yard Fluent walk-through indoors: short, plain-language lessons that teach you to identify what's growing, understand what it needs, and care for your landscape with confidence — whenever it suits you.</p>
+        <hr class="rule" style="margin-inline: auto;">
+        <p>It isn't ready just yet, and we'd rather get it right than rush it. Leave your email and you'll be the first to know when it opens — no spam, just one note when there's something worth your time.</p>
+
+        <!-- TODO: LEARN — wire this form to a real email provider
+             (Mailchimp / ConvertKit / Buttondown, etc.). It currently
+             has no action and does not submit anywhere. -->
+        <form class="notify-form" aria-label="Get notified when Learn launches" onsubmit="return false;">
+          <label class="visually-hidden" for="notify-email">Email address</label>
+          <input type="email" id="notify-email" name="email" placeholder="you@example.com" autocomplete="email" required>
+          <button class="btn btn--primary" type="submit">Notify me</button>
+        </form>
+        <p style="font-size: var(--step--1); color: var(--text-muted); margin-top: var(--space-s);">
+          <!-- TODO: form is a non-functional placeholder until connected -->
+          Prefer to talk to a person? You don't have to wait for the course.
+        </p>
+
+        <div class="btn-row" style="margin-top: var(--space-l);">
+          <a class="btn btn--soil" href="/book">Book a consult instead</a>
+          <a class="btn btn--ghost" href="/how-it-works">See how a visit works</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== SITE FOOTER (keep in sync across pages) ===== -->
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <div class="site-footer__brand">
+        <img class="site-footer__logo" src="/assets/yardfluent-logo-reversed.png" alt="Yard Fluent" width="200" height="100">
+        <p class="site-footer__tag">Confidence grows here.</p>
+        <p class="site-footer__place">Serving Grand Rapids &amp; the Forest Hills area, Michigan.</p>
+      </div>
+      <nav class="site-footer__nav" aria-label="Footer">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="/how-it-works">How it works</a></li>
+          <li><a href="/services">Services &amp; pricing</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/blog/">Field notes</a></li>
+          <li><a href="/learn/">Learn</a></li>
+          <li><a href="/book">Book a consult</a></li>
+        </ul>
+      </nav>
+      <div class="site-footer__contact">
+        <h2>Get in touch</h2>
+        <!-- TODO: confirm real email address -->
+        <a href="mailto:hello@yardfluent.com">hello@yardfluent.com</a>
+        <!-- TODO: confirm real phone number (or remove) -->
+        <a href="tel:+16165550000">(616) 555-0000</a>
+        <a class="btn btn--ghost-light" href="/book">Book a consult</a>
+      </div>
+    </div>
+    <div class="wrap site-footer__base">
+      <p>© <span id="year">2026</span> Yard Fluent. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>

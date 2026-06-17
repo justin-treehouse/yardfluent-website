@@ -1,0 +1,6 @@
+.DS_Store
+*.log
+.vercel
+
+# Local dev-only preview config (not needed for deployment)
+.claude/
