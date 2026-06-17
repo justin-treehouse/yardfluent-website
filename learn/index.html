@@ -57,17 +57,18 @@
         <hr class="rule" style="margin-inline: auto;">
         <p>It isn't ready just yet, and we'd rather get it right than rush it. Leave your email and you'll be the first to know when it opens — no spam, just one note when there's something worth your time.</p>
 
-        <!-- TODO: LEARN — wire this form to a real email provider
-             (Mailchimp / ConvertKit / Buttondown, etc.). It currently
-             has no action and does not submit anywhere. -->
-        <form class="notify-form" aria-label="Get notified when Learn launches" onsubmit="return false;">
+        <!-- TODO: LEARN — replace this mailto fallback with a real email
+             provider (Mailchimp / ConvertKit / Buttondown, etc.). Until
+             then the form composes an email rather than silently failing,
+             so it is honest about what it does. -->
+        <form class="notify-form" aria-label="Get notified when Learn launches"
+              onsubmit="event.preventDefault(); var e=document.getElementById('notify-email'); if(e.checkValidity()){ window.location.href='mailto:hello@yardfluent.com?subject='+encodeURIComponent('Notify me when Learn launches')+'&body='+encodeURIComponent('Please add me to the Learn waitlist: '+e.value); } else { e.reportValidity(); }">
           <label class="visually-hidden" for="notify-email">Email address</label>
           <input type="email" id="notify-email" name="email" placeholder="you@example.com" autocomplete="email" required>
           <button class="btn btn--primary" type="submit">Notify me</button>
         </form>
         <p style="font-size: var(--step--1); color: var(--text-muted); margin-top: var(--space-s);">
-          <!-- TODO: form is a non-functional placeholder until connected -->
-          Prefer to talk to a person? You don't have to wait for the course.
+          This opens your email app so you can send us a quick note — automated sign-up is coming soon.
         </p>
 
         <div class="btn-row" style="margin-top: var(--space-l);">
@@ -102,8 +103,7 @@
         <h2>Get in touch</h2>
         <!-- TODO: confirm real email address -->
         <a href="mailto:hello@yardfluent.com">hello@yardfluent.com</a>
-        <!-- TODO: confirm real phone number (or remove) -->
-        <a href="tel:+16165550000">(616) 555-0000</a>
+        <!-- TODO: add a real phone number here when available — fake placeholder tel: link removed to avoid shipping a dead/fake link -->
         <a class="btn btn--ghost-light" href="/book">Book a consult</a>
       </div>
     </div>

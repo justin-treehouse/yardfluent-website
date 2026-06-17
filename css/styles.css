@@ -357,6 +357,9 @@ p { text-wrap: pretty; }
 .testimonial blockquote { font-family: var(--font-head); font-size: var(--step-1); line-height: 1.4; color: var(--bark); }
 .testimonial figcaption { margin-top: var(--space-s); font-weight: 600; color: var(--canopy); }
 .testimonial figcaption span { display: block; font-weight: 400; color: var(--text-muted); font-size: var(--step--1); }
+.testimonial--placeholder { border-left-style: dashed; border-left-color: var(--sage); background: var(--moss-tint); box-shadow: none; }
+.testimonial--placeholder blockquote { font-style: italic; color: var(--canopy); }
+.testimonial--placeholder figcaption { color: var(--sage); }
 .section--dark .testimonial { background: color-mix(in srgb, var(--linen) 6%, transparent); }
 .section--dark .testimonial blockquote { color: var(--linen); }
 .section--dark .testimonial figcaption span { color: var(--meadow); }
